@@ -1,0 +1,67 @@
+.bill-page {
+  min-height: 100vh;
+  padding-bottom: 2rem;
+}
+
+.bill-card {
+  padding: 1.5rem;
+  border-radius: var(--radius-lg);
+}
+
+.bill-card-header {
+  border-bottom: 1px dashed var(--border-color);
+  padding-bottom: 1rem;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: var(--bg-tertiary);
+}
+
+.status-pending {
+  color: var(--accent-primary);
+  background: rgba(245, 158, 11, 0.1);
+}
+
+.status-cooking {
+  color: var(--accent-secondary);
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.status-ready {
+  color: var(--accent-success);
+  background: rgba(16, 185, 129, 0.1);
+}
+
+.qty-badge-small {
+  background-color: var(--bg-tertiary);
+  padding: 0.1rem 0.3rem;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 0.75rem;
+}
+
+.border-color-light {
+  border-color: rgba(255, 255, 255, 0.03);
+}
+
+.last-no-border:last-child {
+  border-bottom: none;
+}
+
+.bill-card-footer {
+  border-top: 1px dashed var(--border-color);
+  padding-top: 1rem;
+}
+
+.grand-total-panel {
+  padding: 1.5rem;
+  background: linear-gradient(135deg, rgba(26, 29, 36, 0.8) 0%, rgba(245, 158, 11, 0.05) 100%);
+  border-color: rgba(245, 158, 11, 0.2);
+}
