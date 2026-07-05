@@ -1,16 +1,38 @@
-# React + Vite
+# 🍽️ Menu-POS (ระบบจุดขายและจัดการเมนูร้านอาหาร)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+แอปพลิเคชันจัดการหน้าร้าน (Point of Sale) และระบบสั่งอาหารที่ออกแบบมาเพื่อเพิ่มประสิทธิภาพการทำงานของร้านอาหารหรือคาเฟ่ โปรเจกต์นี้พัฒนาขึ้นเพื่อแสดงทักษะด้าน Modern Web Development, การจัดการ State (State Management) และการเชื่อมต่อระบบ Backend 
 
-Currently, two official plugins are available:
+## 🚀 ฟีเจอร์หลัก (Key Features)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **ระบบสั่งอาหารและตะกร้าสินค้า:** อินเทอร์เฟซที่ใช้งานง่ายสำหรับดูเมนูและจัดการคำสั่งซื้อ
+- **การจัดการออเดอร์และออกบิล:** ระบบประมวลผลคำสั่งซื้อและสรุปยอดบิลที่มีประสิทธิภาพ
+- **แดชบอร์ดสำหรับผู้ดูแลระบบ:** แสดงข้อมูลสถิติและติดตามยอดขายผ่านกราฟแบบ Interactive
+- **ระบบ QR Code:** รองรับการสร้าง QR Code แบบ Dynamic สำหรับเมนูดิจิทัลหรือระบบจัดการโต๊ะ
+- **การแจ้งเตือนผู้ใช้:** มีระบบ Toast notification เพื่อตอบสนองการกระทำของผู้ใช้อย่างรวดเร็ว
 
-## React Compiler
+## 🛠️ เทคโนโลยีที่ใช้ (Tech Stack)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React, Vite, CSS
+- **Routing:** React Router DOM
+- **Backend & Database:** Supabase (PostgreSQL, Authentication)
+- **Data Visualization:** Recharts
+- **Libraries อื่นๆ:** Lucide React (ไอคอน), React Hot Toast (แจ้งเตือน), QR Code React
 
-## Expanding the ESLint configuration
+## 💡 จุดประสงค์ของโปรเจกต์
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+โปรเจกต์นี้ถูกพัฒนาขึ้นเพื่อเป็นผลงานสำหรับประกอบการสมัครงาน (Portfolio) โดยมุ่งเน้นแสดงทักษะการสร้าง Full-stack Web Application ตั้งแต่เริ่มต้นจนจบ ให้ความสำคัญกับโครงสร้างโค้ดที่สะอาด ประสบการณ์การใช้งานที่ดี (UX/UI) และการผสานการทำงานกับ Third-party service อย่าง Supabase จนออกมาเป็นระบบที่พร้อมใช้งานจริง
+
+## 🏃‍♂️ การรันโปรเจกต์ในเครื่อง (Running Locally)
+
+1. Clone repository
+2. ติดตั้ง dependencies ด้วยคำสั่ง: `npm install`
+3. ตั้งค่าคีย์ Supabase ในไฟล์ Environment Variables
+4. เริ่มต้นเซิร์ฟเวอร์ด้วยคำสั่ง: `npm run dev`
+
+## 🔐 สิทธิ์การเข้าถึงสำหรับผู้ดูแลระบบ (Admin Access)
+
+สำหรับการทดสอบระบบแดชบอร์ดและการจัดการร้าน สามารถเข้าสู่ระบบผู้ดูแลระบบ (Admin) ได้ตามรายละเอียดด้านล่าง:
+
+- **URL เข้าสู่ระบบ:** [http://localhost:5173/admin](http://localhost:5173/admin)
+- **อีเมล:** `chanansane1@gmail.com`
+- **รหัสผ่าน:** `123456`
